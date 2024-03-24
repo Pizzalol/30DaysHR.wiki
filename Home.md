@@ -170,3 +170,5 @@ TODO
 
 ![test](https://github.com/Pizzalol/30DaysHR/blob/f026cdcaf0e648f4813cdc94fa48840b64be1866/Documentation/pamti.jpg)
 
+
+![jojioij](https://github.com/Pizzalol/30DaysHR/blob/f026cdcaf0e648f4813cdc94fa48840b64be1866/Documentation/pamti.jpg)
