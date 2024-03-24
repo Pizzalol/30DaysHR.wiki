@@ -107,15 +107,25 @@ TODO
 ## 3.1. Dinamika realizacije zahtjeva
 
 U inicijalnoj verziji Recy razvile bi se samo funkcijski zahtjevi s najvišim prioritetom:
+
 **FZ-1**: Sustav će omogućiti prijavu korisnika u sustav aplikacije uz verifikaciju identiteta korisnika.
+
 **FZ-2**: Sustav će omogućiti dodavanje i brisanje novih korisnika u ulozi radnika od strane vlasnika.
+
 **FZ-3**: Sustav će omogućiti unos podataka o reciklabilnim materijalima.
+
 **FZ-4**: Sustav će omogućiti prikaz stanja o reciklabilnim materijalima.
+
 **FZ-7**: Sustav će omogućiti praćenje procesa recikliranja.
 
 U narednim verzijama planirana je realizacija preostalih zahtjeva:
+
 **FZ-5**: Sustav će omogućiti prikaz kritičnog stanja.
+
 **FZ-6**: Sustav će omogućiti obavještavanje o kritičnom stanju
+
 **FZ-8**: Sustav će omogućiti izradu izvještaja.
+
 **FZ-9**: Sustav će omogućiti prikaz statističkih podataka.
+
 **FZ-10**: Sustav će omogućiti pregled svih korisnika u centru za recikliranje uz ograničenje da je trenutni korisnik u ulozi administratora ili vlasnika
