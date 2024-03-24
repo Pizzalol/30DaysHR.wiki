@@ -167,3 +167,4 @@ Svi planirani nefunkcionalni zahtjevi za softversko rješenje su prezentirani.
 # 5. Skice zaslona
 
 TODO
+
