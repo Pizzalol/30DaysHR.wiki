@@ -129,3 +129,41 @@ U narednim verzijama planirana je realizacija preostalih zahtjeva:
 **FZ-9**: Sustav će omogućiti prikaz statističkih podataka.
 
 **FZ-10**: Sustav će omogućiti pregled svih korisnika u centru za recikliranje uz ograničenje da je trenutni korisnik u ulozi administratora ili vlasnika
+
+# 4. Nefunkcionalni zahtjevi
+
+## 4.1. Izgled softvera
+
+**NFZ-1** – Sustav će interakciju s korisnikom provoditi preko grafičkog sučelja.
+
+**NFZ-2** – Sustav će pratiti formalan/korporativni stil grafičkog sučelja
+
+## 4.2. Upotrebljivost softvera
+
+**NFZ-3** - Sustav će koristiti grafove za statističke prikaze
+
+## 4.3. Performanse softvera
+
+**NFZ-4** - Sustav će u izvještajima zaokruživati na 2 decimale
+
+**NFZ-5** - Sustav će biti dostupan 365 dana u godini, 24 sata na dan
+
+## 4.4. Izvođenje softvera i okruženje
+
+**NFZ-6** - Sustav treba raditi na računalima s instaliranim operacijskim sustavom Windows 10 ili novijim verzijama Windows operacijskog sustava
+
+## 4.5. Sigurnost i privatnost
+
+**NFZ-7** - Sustav omogućuje samo vlasnicima i administratoru unos novih korisnika u ulozi radnika
+
+**NFZ-8** - Sustav omogućuje samo administratoru unos novih korisnika u ulozi vlasnika
+
+**NFZ-9** - Sustav omogućuje samo korisnicima u ulozi administratora ili vlasnika pregled podataka o svim korisnicima
+
+## 4.6. Ostalo
+
+Svi planirani nefunkcionalni zahtjevi za softversko rješenje su prezentirani.
+
+# 5. Skice zaslona
+
+TODO
